@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qasim Ali Shah AI Clone</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 {
+            color: #0f172a;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        p {
+            color: #64748b;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: background 0.3s, transform 0.2s;
+            cursor: pointer;
+            border: none;
+            font-size: 16px;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Qasim Ali Shah AI Clone</h1>
+    <p>An interactive assistant reflecting the motivational insights of Qasim Ali Shah. This AI clone is meticulously crafted to mirror his profound philosophy, compassionate mentorship, and life-coaching style. It provides thoughtful, inspiring, and professional guidance on leadership, career, and personal growth 24/7.</p>
+    <button onclick="toggleChat()" class="btn">Start Conversation</button>
+</div>
+
+<!-- Qasim Ali Shah AI Chat Widget -->
+<div id="ai-chat-widget" style="position: fixed; bottom: 20px; right: 20px; z-index: 9999; font-family: Arial, sans-serif;">
+    <!-- Floating Circular Button -->
+    <button onclick="toggleChat()" style="background-color: #007bff; color: white; border: none; width: 60px; height: 60px; border-radius: 50%; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); font-size: 24px; display: flex; align-items: center; justify-content: center; outline: none;">
+        💬
+    </button>
+
+    <!-- Chat Box Window (Hidden by default) -->
+    <div id="chat-window" style="display: none; position: absolute; bottom: 75px; right: 0; width: 360px; height: 500px; background: white; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.15); overflow: hidden; border: 1px solid #ddd;">
+        <!-- Header -->
+        <div style="background: #007bff; color: white; padding: 15px; font-weight: bold; display: flex; justify-content: space-between; align-items: center;">
+            <span>Qasim Ali Shah AI</span>
+            <button onclick="toggleChat()" style="background: none; border: none; color: white; font-size: 20px; cursor: pointer; line-height: 1;">×</button>
+        </div>
+        <!-- Character.ai Iframe -->
+        <iframe src="https://character.ai/chat/ovUBgpXZIQOCY5_pyMhe9iPKS0DAVm0fBC6RkXOJIDU" width="100%" height="440px" style="border: none;"></iframe>
+    </div>
+</div>
+
+<!-- JavaScript to Toggle Chat Window -->
+<script>
+function toggleChat() {
+    var chatWindow = document.getElementById('chat-window');
+    if (chatWindow.style.display === 'none' || chatWindow.style.display === '') {
+        chatWindow.style.display = 'block';
+    } else {
+        chatWindow.style.display = 'none';
+    }
+}
+</script>
+
+</body>
+  </html>
+  
